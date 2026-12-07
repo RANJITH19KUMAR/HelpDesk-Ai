@@ -1,0 +1,44 @@
+[
+  {
+    "article_id": "KB-0001",
+    "title": "Wi-Fi Connection and Network Troubleshooting",
+    "category": "Network",
+    "description": "Comprehensive guide for diagnosing and fixing wireless network connectivity failures and drops.",
+    "solution_steps": "1. Turn your device's Wi-Fi adapter off, wait 10 seconds, and turn it back on.\n2. Open Command Prompt and type 'ipconfig /flushdns' then press Enter.\n3. Forget the 'Corp-Secure-WiFi' network from Network Settings and reconnect with your domain credentials.\n4. If using a home router, restart the modem/router.\n5. If the issue persists, contact IT Service Desk with your MAC address."
+  },
+  {
+    "article_id": "KB-0002",
+    "title": "Microsoft Outlook Not Opening or Freezing on Startup",
+    "category": "Email",
+    "description": "Steps to resolve Outlook hanging on 'Loading Profile' or crashing immediately upon launch.",
+    "solution_steps": "1. Press Windows Key + R, type 'outlook.exe /safe' and press Enter to launch Outlook in Safe Mode.\n2. Go to File > Options > Add-ins and disable third-party COM Add-ins.\n3. Close Outlook, navigate to Task Manager, and kill any lingering 'OUTLOOK.EXE' processes.\n4. Run Quick Repair: Open Windows Settings > Apps > Installed apps > Microsoft 365 > Modify > Quick Repair.\n5. Restart your workstation."
+  },
+  {
+    "article_id": "KB-0003",
+    "title": "Corporate VPN Connection Timeout and Authentication Errors",
+    "category": "Network",
+    "description": "Troubleshooting GlobalProtect / Cisco AnyConnect VPN failures when working remotely.",
+    "solution_steps": "1. Verify that your home internet is working by loading standard web pages.\n2. Open Authenticator on your mobile phone and approve the latest MFA challenge.\n3. In the VPN client, select the secondary portal gateway (e.g., vpn-west.company.com).\n4. Reset winsock catalog by opening PowerShell as admin and running 'netsh winsock reset'.\n5. Restart your computer and reconnect."
+  },
+  {
+    "article_id": "KB-0004",
+    "title": "Domain Password Reset and Multi-Factor Authentication (MFA) Setup",
+    "category": "Access",
+    "description": "Self-service procedure to unlock user accounts or reset expired domain passwords.",
+    "solution_steps": "1. Navigate to the self-service portal at https://passwordreset.company.com.\n2. Enter your corporate email and complete the Microsoft Authenticator or SMS verification.\n3. Choose a new password meeting the complexity policy: at least 12 characters, uppercase, lowercase, numbers, and symbols.\n4. Wait 2 minutes for Active Directory synchronization across all regional domain controllers.\n5. Lock and unlock your computer with the new password."
+  },
+  {
+    "article_id": "KB-0005",
+    "title": "Office Printer Offline and Print Queue Clearing",
+    "category": "Hardware",
+    "description": "Guide to resolving printer offline errors and clearing jammed spooler print jobs in Windows.",
+    "solution_steps": "1. Open Windows Run (Win + R), type 'services.msc' and press Enter.\n2. Locate 'Print Spooler' service, right-click, and select Stop.\n3. Open Windows Explorer and navigate to 'C:\\Windows\\System32\\spool\\PRINTERS'. Delete all pending files inside this folder.\n4. Return to Services, right-click 'Print Spooler' and select Start.\n5. Verify that the printer shows 'Ready' in Printers & Scanners settings."
+  },
+  {
+    "article_id": "KB-0006",
+    "title": "Visual Studio Code and Development Environment Configuration",
+    "category": "Software",
+    "description": "Standard setup instructions and policy compliance for developer workstations.",
+    "solution_steps": "1. Request approval via Software Provisioning portal for Visual Studio Code.\n2. Ensure corporate proxy environment variables (HTTP_PROXY, HTTPS_PROXY) are configured if required.\n3. Install approved extensions from enterprise marketplace only.\n4. Verify Git executable path in Settings: terminal.integrated.shell.windows."
+  }
+]

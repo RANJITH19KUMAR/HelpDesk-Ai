@@ -1,0 +1,33 @@
+[
+  {
+    "request_id": "PRV-2026-0001",
+    "employee_name": "Alex Jenkins",
+    "email": "alex.jenkins@company.com",
+    "software_name": "Visual Studio Code",
+    "business_reason": "Required for building the new cloud automation scripts and web UI frontend.",
+    "status": "Provisioned",
+    "created_at": "2026-11-01T08:00:00",
+    "updated_at": "2026-11-01T08:05:00",
+    "provisioning_logs": [
+      "Request submitted on 2026-11-01. Awaiting IT Administrator review.",
+      "IT Administrator approved the request.",
+      "Automated Engine: Validating enterprise software license pool for 'Visual Studio Code'.",
+      "Automated Engine: Target endpoint agent verified. Dispatching silent installation payload.",
+      "Automated Engine: Application installation verified. Registry policies applied.",
+      "Provisioning Completed: 'Visual Studio Code' is now available for alex.jenkins@company.com."
+    ]
+  },
+  {
+    "request_id": "PRV-2026-0002",
+    "employee_name": "Priya Sharma",
+    "email": "priya.sharma@company.com",
+    "software_name": "Docker Desktop",
+    "business_reason": "Needed for local container testing of microservice architecture prototype.",
+    "status": "Pending",
+    "created_at": "2026-11-02T13:45:00",
+    "updated_at": "2026-11-02T13:45:00",
+    "provisioning_logs": [
+      "Request submitted on 2026-11-02. Awaiting IT Administrator review."
+    ]
+  }
+]
